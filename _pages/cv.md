@@ -23,7 +23,9 @@ Experience
   * Advised by Prof. Sunghoon Ivan Lee
   * Developed a wearable-based digital biomarker for monitoring upper-limb stroke recovery, enabling a 60% reduction in required clinical trial sample size and supporting remote recovery monitoring. Manuscript under review.
   * Applied ML models integrating baseline clinical and kinematic data to reduce 3-month outcome prediction error by 31–52%, enabling earlier identification of at-risk patients and personalized rehabilitation planning. Manuscript in preparation.
-  * Engineered a wrist-worn digital biomarker to quantify compensation movements; achieved a 0.67 Spearman’s correlation with compensation scores, providing a validated metric for objective, long-term monitoring. Manuscript in preparation.
+  * Engineered a kinematic feature from wrist-worn accelerometer data that quantifies compensatory movements, achieving a Spearman’s correlation of 0.65 with compensation scores and providing a validated, objective metric for long-term monitoring. Manuscript in preparation.
+  * Improved DAPS’s correlation with traditional clinical assessments by 29% using representations from a wearable foundation model, and analyzed the foundation model’s interpretability. Manuscript in preparation.
+
 
 * 06/2025 - 09/2025: Research Mentor, University of Massachusetts Amherst
   * Supervised undergraduate research on predictive modeling of stroke risk using electronic health records (EHR).
@@ -42,8 +44,8 @@ Experience
 
 Awards
 ======
-* College Student Research Creative Awards, Ministry of Science and Technology (MOST), Taiwan, 06/2023 
-* Undergraduate Research Fellowship, Ministry of Science and Technology (MOST), Taiwan, 09/2022
+* College Student Research Creative Award, Ministry of Science and Technology (MOST), Taiwan, 09/2022 
+* Undergraduate Research Fellowship, Ministry of Science and Technology (MOST), Taiwan, 06/2021
 * Second Runner-up, SG Healthcare AI Datathon & EXPO, 12/2021
 
 Publications
