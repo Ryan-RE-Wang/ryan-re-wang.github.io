@@ -1,7 +1,7 @@
 ---
 title: "Eliminating race-related shortcuts in deep neural networks for chest X-ray analysis"
 collection: publications
-category: conferences
+category: workshops_non_archival
 permalink: /publication/2022-03-01-aaai_workshop
 date: 2022-03-01
 venue: 'AAAI 2022 Workshop: Trustworthy AI for Healthcare'
