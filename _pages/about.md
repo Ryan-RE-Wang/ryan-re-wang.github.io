@@ -14,4 +14,4 @@ Prior to joining UMass, Ryan earned his B.S. in Computer Science from National T
 ### Recent Updates
 * **[May 2026]** Passed Ph.D. Portfolio with Distinction.
 * **[Sep 2026]** Our paper, "Assessment of upper-limb motor recovery after stroke using a wrist-worn accelerometer digital biomarker" is now published in <i>Science Translational Medicine<i>.
-* **[Dec 2026]** Our paper, "Wearable Foundation Model Representations as a Digital Biomarker for Upper-Limb Motor Severity After Stroke" is now accepted in <i>AAAI Bridge Program on AI for Medicine and Healthcare<i> and will appear in <i>PMLR<i>.
+* **[Dec 2026]** Our paper, "Wearable Foundation Model Representations as a Digital Biomarker for Upper-Limb Motor Severity After Stroke" is now accepted in <i>AAAI 2027 AI for Medicine and Healthcare AAAI Bridge Program<i> and will appear in <i>PMLR<i>.
