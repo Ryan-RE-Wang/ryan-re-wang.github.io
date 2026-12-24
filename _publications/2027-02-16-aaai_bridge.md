@@ -1,7 +1,7 @@
 ---
 title: "Wearable Foundation Model Representations as a Digital Biomarker for Upper-Limb Motor Severity After Stroke"
 collection: publications
-category: conferences
+category: workshops_archival
 permalink: /publication/2027-02-16-aaai_bridge
 date: 2027-02-16
 venue: 'AAAI 2027 AI for Medicine and Healthcare AAAI Bridge Program 2027 (to appear in PMLR).'
