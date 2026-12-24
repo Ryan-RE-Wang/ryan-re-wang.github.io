@@ -6,7 +6,7 @@ permalink: /publication/2027-02-16-aaai_bridge
 date: 2027-02-16
 venue: 'AAAI 2027 AI for Medicine and Healthcare AAAI Bridge Program 2027 (to appear in PMLR).'
 paperurl: ''
-citation: 'Wang, R., Lee, S. I. (2027). Wearable Foundation Model Representations as a Digital Biomarker for Upper-Limb Motor Severity After Stroke. AAAI Bridge Program on AI for Medicine and Healthcare. To appear in PMLR.'
+citation: '<b\Wang, R.\b>, Lee, S. I. (2027). Wearable Foundation Model Representations as a Digital Biomarker for Upper-Limb Motor Severity After Stroke. AAAI Bridge Program on AI for Medicine and Healthcare. To appear in PMLR.'
 excerpt: ''
 
 ---
